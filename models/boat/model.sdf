@@ -565,13 +565,5 @@
       <yVV>0.0</yVV>
       <nRR>0.0</nRR>
     </plugin>
-    <plugin filename="libRealGazebo.so" name="custom::RealGazebo">
-      <unreal_ip>127.0.0.1</unreal_ip>      <!-- only localhost supported, try to use RealGazebo-ROS2 to use another address -->
-      <unreal_port>5005</unreal_port>       <!-- only 5005 port supported, try to use RealGazebo-ROS2 to use another port -->
-      <motorJointList>
-        <motorJoint name="left_engine_propeller_joint"/>
-        <motorJoint name="right_engine_propeller_joint"/>
-      </motorJointList>
-    </plugin>
   </model>
 </sdf>
